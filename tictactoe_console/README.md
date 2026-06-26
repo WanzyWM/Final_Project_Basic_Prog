@@ -5,7 +5,7 @@ Name      :  Ali Mahha
 Student ID:  5999252001
 Class     :  IUP
 ## GitHub Repository
-_Link: http://github.com/WanzyWM/Final_Project_Basic_Prog
+_Link: https://github.com/WanzyWM/Final_Project_Basic_Prog/tree/main/tictactoe_console
 
 ---
 
